@@ -1,6 +1,6 @@
 > **Note**
 >
-> This package is a project in the [Creating NPM Package book](https://amzn.to/4aUJ3Qg).
+> This package is a project in the [Creating NPM Package book](https://amzn.to/4lifL3n).
 
 # Thank You Tweet Button 002
 
@@ -40,13 +40,20 @@ pnpm add thank-you-tweet-button-002
 
 ## Usage
 
-```js
+First, import the library's stylesheet. Then, import and use the components as shown below:
+
+```jsx
 import { TweetButton } from "thank-you-tweet-button-002";
+import "thank-you-tweet-button-002/index.css";
 
 function App() {
   return <TweetButton />;
 }
 ```
+
+### Why import the stylesheet?
+
+The components rely on predefined CSS classes for styling. Importing the stylesheet once ensures consistent application of these styles across all components.
 
 ## Dependencies
 
@@ -54,8 +61,6 @@ function App() {
 
 ## Dev Dependencies
 
-- [Babel](https://github.com/babel/babel)
-- [Jest](https://github.com/jestjs/jest)
-- [Jest Transform CSS](https://github.com/dferber90/jest-transform-css)
+- [Vite](https://github.com/vitejs/vite)
+- [Vitest](https://github.com/vitest-dev/vitest)
 - [React Testing Library](https://github.com/testing-library/react-testing-library)
-- [Release It](https://github.com/release-it/release-it)

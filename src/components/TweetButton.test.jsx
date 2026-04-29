@@ -1,8 +1,7 @@
-import React from "react";
+import { test } from "vitest";
 import { render } from "@testing-library/react";
-import { test } from "@jest/globals";
 import { TweetButton } from "./TweetButton";
 
 test("tweet button renders correctly", () => {
-  render(<TweetButton />);
+  render(<TweetButton rating={37} bestNPMPackage="React YouTube Playlist" />);
 });
